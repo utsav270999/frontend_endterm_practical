@@ -1,0 +1,60 @@
+
+:root {
+    --bg: #f2f2f2;
+    --text: #222222;
+    --card: #ffffff;
+    --accent: #007bff;
+}
+
+body.dark {
+    --bg: #222222;
+    --text: #ffffff;
+    --card: #333333;
+    --accent: #ff9800;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: var(--card);
+    border-radius: 10px;
+}
+
+h1 {
+    margin: 0;
+}
+
+button {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.card {
+    background: var(--card);
+    color: var(--text);
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.date {
+    color: gray;
+    font-size: 14px;
+}
